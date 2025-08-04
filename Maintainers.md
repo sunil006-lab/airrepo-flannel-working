@@ -9,9 +9,9 @@ This file lists the **maintainers** for the OptiFlow (AI-OrchestrateX) project. 
 
 | Name              | GitHub Username    | Email                         | Organization | Role            |
 |-------------------|--------------------|-------------------------------|--------------|-----------------|
-| Sunil Kumar M     | `sunil-optiflow`   | sunil.kumar@example.com       | TCS          | Lead Maintainer |
-| Aishwarya R.      | `aishwarya-dev`    | aishwarya.r@example.com       | OptiFlow Team| Maintainer      |
-| Ravi Teja P.      | `raviteja-ai`      | ravi.teja@example.com         | OptiFlow Team| Maintainer      |
+| Sunil Kumar M     | `sunil006-lab`   | sunilmkr79@gmail.com & sunilmkr@rediffmail.com       | TCS          | Lead Maintainer |
+| Aishwarya R.      | `Yet to be created`    | yet to be created       | OptiFlow Team| Maintainer      |
+| Ravi Teja P.      | `Yet to be created`      | Yet to be created         | OptiFlow Team| Maintainer      |
 
 ---
 

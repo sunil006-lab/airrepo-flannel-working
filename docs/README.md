@@ -31,6 +31,7 @@ The **Docs** module is dedicated to hosting architecture diagrams, user guides, 
 ## ✍️ Recommended Inclusions
 
 - 📜 Whitepaper / CNCF Proposal PDF
+- 📦 Design documents repo - https://github.com/sunil006-lab/Optiflow-sandbox.git
 - 🧱 System architecture diagrams
 - ⚙️ Component interaction diagrams
 - 📘 API reference using Swagger / Redoc
